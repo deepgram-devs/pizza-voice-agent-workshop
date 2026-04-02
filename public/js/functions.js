@@ -91,11 +91,12 @@ function removeFromOrder({ item }) {
 }
 
 // Function dispatch map - maps function names to handlers
-export const FUNCTION_HANDLERS = {
+// Uses Object.create(null) to avoid prototype key collisions
+export const FUNCTION_HANDLERS = Object.assign(Object.create(null), {
   getMenuItems: () => getMenuItems(),
   addToOrder: (args) => addToOrder(args),
   removeFromOrder: (args) => removeFromOrder(args),
-};
+});
 
 // Function definitions for the Deepgram Settings message
 export const FUNCTION_DEFINITIONS = [

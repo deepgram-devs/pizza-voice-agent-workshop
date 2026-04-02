@@ -108,3 +108,13 @@ See [EXTENSIONS.md](EXTENSIONS.md) for 7 expansion ideas ranging from beginner t
 | Agent doesn't respond | Button should show green "Listening" — if muted (red), click to unmute |
 | Port 3000 in use | Kill the other process or set `PORT=3001 npm start` |
 | Browser blocks mic | Must be on `localhost` or HTTPS — `file://` won't work |
+
+## Security
+
+This project is designed for **local workshop use only**. Do not deploy to a public network without adding:
+
+- **Authentication** on the WebSocket proxy endpoint
+- **Rate limiting** to prevent API credit abuse
+- **TLS** (HTTPS/WSS) — API keys sent via the browser input travel as WebSocket query parameters in cleartext over `ws://`
+
+The recommended approach is to set your API key in `.env` (server-side) rather than entering it in the browser. See `.env.example` for the expected format.
