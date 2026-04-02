@@ -9,6 +9,14 @@ A hands-on workshop for learning Deepgram's Voice Agent API. Order pizza by talk
 - A modern browser (Chrome, Firefox, Edge, Safari)
 - A working microphone
 
+## Demo
+
+
+
+https://github.com/user-attachments/assets/f444ba6f-311b-4e97-a7c0-774959e1b508
+
+
+
 ## Quick Start
 
 ```bash
